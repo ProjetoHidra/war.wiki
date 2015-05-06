@@ -1,8 +1,8 @@
-
-***
 A API possui um objeto padronizado (POJO) para manipulação de suas funcionalidades. 
 
 Esta classe é composta de seus respectivos construtores, juntamente com seus atributos e respectivos _getters_ e _setters_
+
+***
 
 * git - Um objeto do tipo Git.
 * localPath
@@ -12,4 +12,4 @@ Esta classe é composta de seus respectivos construtores, juntamente com seus at
 * repository
 * added
 * removed
-* status* 
+* status*
