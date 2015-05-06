@@ -1,3 +1,6 @@
+> A arquitetura da API possui uma camada de Serviços que é composta pelos seguintes Serviços Web.
+
+
 ## Start
 Serviço Web responsável pela `instanciação` e `inicialização` de um repositório. 
 ## AddOn
