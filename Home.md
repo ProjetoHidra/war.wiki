@@ -3,7 +3,7 @@
 
 
 
-> Este projeto incorpora o trabalho de conclusão de curso dos alunos _**Danielli Urbieta**_ e _**Pedro Souza**_ do curso de **Ciência da Computação** Da _faculdade de Computação (**FACOM**) da Universidade Federal do Mato Grosso do Sul_ (_**UFMS**_)
+> Este projeto incorpora o trabalho de conclusão de curso dos alunos _**Danielli Urbieta**_ e _**Pedro Souza**_ do curso de **Ciência da Computação** da _faculdade de Computação (**FACOM**) da Universidade Federal do Mato Grosso do Sul_ (_**UFMS**_)
 
 
 
