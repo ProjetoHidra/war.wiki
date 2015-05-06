@@ -1,6 +1,6 @@
 # Hidra - Uma API para desenvolvimento de Repositório de Linha de Processo de Negócio baseada em Jgit e Web Services em Java
 
-_### Bem vindo a wiki._
+
 
 
 > Este projeto incorpora o trabalho de conclusão de curso dos alunos _**Danielli Urbieta**_ e _**Pedro Souza**_ do curso de **Ciência da Computação** Da _faculdade de Computação (**FACOM**) da Universidade Federal do Mato Grosso do Sul_ (_**UFMS**_)
