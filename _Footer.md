@@ -1,1 +1,1 @@
-Souza - Urbieta - Ciência da Computação Campo Grande - MS. 2014 - 2015
+Souza - Urbieta - Ciência da Computação - Campo Grande - MS. 2014 - 2015
